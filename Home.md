@@ -1,4 +1,4 @@
 # Fedora38 Utilities Wiki
 
 ## Topics
-* [Configuration](/Configuration)
+* [Configuration](/Tutt-Library/fedora38-utilities/wiki/Configuration)
