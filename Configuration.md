@@ -1,8 +1,5 @@
-## Background
-The fedora38-utilities project can be run as a standalone [Flask](http://flask.pocoo.org/) or as Python module in other applications by installing through pip or running `python setup.py` from the root directory.
-
-## Configuration
-This project follows the Flask-based pattern of creating an `instance` directory off the project's root directory with a `config.py` file that needs the following variables to be set:
+## Configuration Variables
+This project follows the Flask-based pattern of creating an `instance` directory off the project's root with a `config.py` file that needs the following variables to be set:
 
 <table>
 <tr><th>Variable</th>
